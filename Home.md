@@ -41,6 +41,21 @@ bv. docker build -t test
 ![image](https://github.com/user-attachments/assets/1a66cbdc-ce5f-40fc-800e-a5f10533d6a9)
 
 Je hebt voor dit commando ook meerdere opties:
-* fdsrf
+* -t of --tag : geeft een tag aan de image
+* -f of --file : specificeert een atlernatieve Dockerfile
+* --build-arg : geeft een argument door aan de Dockerfile
+* --no-cache : Voorkomt cashing waardoor er altijd iets nieuws gebouwd word
+* --pull : Forceer het pullen van de nieuwste versie van de image
+* -q of --quiet: Minimaliseert de output
+
+1.3.3 docker images
+Dit commando lijst al de Docker images op u pc
+![image](https://github.com/user-attachments/assets/7fc17abe-ec42-443f-9e4e-636c92ea1252)
+
+1.3.4 docker ps
+Dit commando lijst al de actieve containers
+![image](https://github.com/user-attachments/assets/f54336ea-6ebf-4107-9485-51ebfc5b126b)
+
+1.3.5 docker stop
 
 
