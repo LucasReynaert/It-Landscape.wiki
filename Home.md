@@ -4,5 +4,5 @@ Dus pak maar en snack en iets om te drinken en geniet.
 
 ## 1. Docker
 ### 1.1 Inleiding
-***
+
 
