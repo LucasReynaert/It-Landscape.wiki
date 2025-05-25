@@ -23,3 +23,7 @@ Stap 3. Run door de installer
 
 Nu hebt u Docker geïnstalleerd en bent u klaar om het te gebruiken. U kan eventueel door de tutorial gaan om Docker gewoon te worden : https://www.docker.com/101-tutorial/.
 
+![image](https://github.com/user-attachments/assets/dffb5e0f-7578-474f-9054-5c1d189c3f3d)
+
+### 1.3 Basiscommando’s
+
