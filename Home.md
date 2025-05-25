@@ -34,7 +34,9 @@ bv. docker run hello-world
 ![image](https://github.com/user-attachments/assets/5376c2e8-7235-4b5a-a9f4-eab622d6588e)
 
 1.3.2 docker build
-Dit commando maakt een nieuwe Docker image gebaseerd op de Dockerfile in u directory bv. docker build -t test
+Dit commando maakt een nieuwe Docker image gebaseerd op de Dockerfile in u directory 
+***
+bv. docker build -t test
 
 ![image](https://github.com/user-attachments/assets/1a66cbdc-ce5f-40fc-800e-a5f10533d6a9)
 
