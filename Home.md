@@ -27,5 +27,9 @@ Nu hebt u Docker geïnstalleerd en bent u klaar om het te gebruiken. U kan event
 
 ### 1.3 Basiscommando’s
 
-1.3.2
+1.3.1 docker run
+Dit is een commando dat word gebruikt om een nieuwe container te starten gebaseerd op een specifieke image
+bv. docker run hello-world
+![image](https://github.com/user-attachments/assets/5376c2e8-7235-4b5a-a9f4-eab622d6588e)
+1.3.2 docker build
 
