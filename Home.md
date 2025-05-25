@@ -40,4 +40,7 @@ bv. docker build -t test
 
 ![image](https://github.com/user-attachments/assets/1a66cbdc-ce5f-40fc-800e-a5f10533d6a9)
 
+Je hebt voor dit commando ook meerdere opties:
+* fdsrf
+
 
