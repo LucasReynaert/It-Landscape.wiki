@@ -27,3 +27,5 @@ Nu hebt u Docker geïnstalleerd en bent u klaar om het te gebruiken. U kan event
 
 ### 1.3 Basiscommando’s
 
+1.3.2
+
