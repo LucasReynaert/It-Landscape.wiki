@@ -7,3 +7,4 @@ Dus pak maar en snack en iets om te drinken en geniet.
 Docker is een open-source containerization platform waarin je je applicatie en dependencies in één pakketje stopt en dat noem je een container. Dit wordt gebruikt om het eeuwenoude probleem op te lossen waarin de applicatie werkt op de developers computer maar niet op de server. Containers zijn licht en kunnen makkelijk verplaatst worden waardoor je Docker image (blauwdruk van je Docker container) op elke computer kan runnen als een Docker container zonder problemen.
 
 Docker is gemaakt in 2013 om deels VM's te vervangen door lichtere en snellere containers. Dit wordt gebruikt door AWS, Azure Cloud en nog veel andere grote en kleine bedrijven voor de portabiliteit van de applicatie en het makkelijke schaalbare aspect.
+### 1.2 Installatie
