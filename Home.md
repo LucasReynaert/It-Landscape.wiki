@@ -1,6 +1,8 @@
 # Welkom bij mijn IT-Landscape wiki!
 In deze wiki gaan we het hebben over docker,cms,mongoDB en ten laatste CICD.
 Dus pak maar en snack en iets om te drinken en geniet.
+![Docker-Emblem-2824623119](https://github.com/user-attachments/assets/76a0ddaf-a8e0-49d2-a7bd-4cfa30f57e52)
+
 
 ## 1. Docker
 ### 1.1 Inleiding
