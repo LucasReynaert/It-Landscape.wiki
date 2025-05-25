@@ -9,3 +9,11 @@ Docker is een open-source containerization platform waarin je je applicatie en d
 
 Docker is gemaakt in 2013 om deels VM's te vervangen door lichtere en snellere containers. Dit wordt gebruikt door AWS, Azure Cloud en nog veel andere grote en kleine bedrijven voor de portabiliteit van de applicatie en het makkelijke schaalbare aspect.
 ### 1.2 Installatie
+Stap 1. Navigeer naar de https://www.docker.com/ website
+
+![image](https://github.com/user-attachments/assets/4542a24d-04d3-4cfa-95ff-20bc9b882565)
+
+Stap 2. Druk op download docker desktop knop en selecteer u OS en open de gedownloade installer
+
+![image](https://github.com/user-attachments/assets/9358d9bb-0fd9-4e26-a189-62c0c8c48c57)
+
