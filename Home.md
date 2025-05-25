@@ -17,3 +17,9 @@ Stap 2. Druk op download docker desktop knop en selecteer u OS en open de gedown
 
 ![image](https://github.com/user-attachments/assets/9358d9bb-0fd9-4e26-a189-62c0c8c48c57)
 
+Stap 3. Run door de installer
+
+![image](https://github.com/user-attachments/assets/d9f060a8-b3d4-406d-9e3f-99dfe8333706)
+
+Nu hebt u Docker geïnstalleerd en bent u klaar om het te gebruiken. U kan eventueel door de tutorial gaan om Docker gewoon te worden : https://www.docker.com/101-tutorial/.
+
