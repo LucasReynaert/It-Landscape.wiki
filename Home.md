@@ -58,6 +58,25 @@ Je hebt voor dit commando ook meerdere opties:
 1.3.6 docker rm : Verwijderd de aangeveven container bv. docker rm angry_carson
 ![image](https://github.com/user-attachments/assets/7752427f-f5db-4aab-b202-8cc93256dea6)
 
+1.3.7 docker pull : Dit commando pulled de laatste docker image van een docker register bv. docker pull ubuntu
+![image](https://github.com/user-attachments/assets/dfb4c22f-e5a2-4ccb-9d65-2834db635b32)
+Je hebt voor dit commando meerdere opties:
+* :latest : pulled de laatste versie van de gevraagde image(default tag)
+* :1.2 : pulled de image met gegeven versie 
+
+1.3.8 docker push : Dit commando push een gegeven dokcer image naar een dokcer register bv. dock push test
+
+1.3.9 docker exec : Dit commando opent eem command prompt om de gegeven container bv. 
+![image](https://github.com/user-attachments/assets/08b7fa14-2d86-4058-8d3b-08ca0b8555f1)
+
+1.3.10 docker-compose : Dit commando is een tool voor het definiëren en het runnen van meerdere containers gebruikt makende van een YAML file
+![image](https://github.com/user-attachments/assets/f31d0659-80f1-48fb-9664-33d380986dcc)
+
+## 1.4 DockerFile
+
+
+
+
 
 
 
