@@ -53,6 +53,7 @@ Je hebt voor dit commando ook meerdere opties:
 ![image](https://github.com/user-attachments/assets/f54336ea-6ebf-4107-9485-51ebfc5b126b)
 
 1.3.5 docker stop : Stopt de aangegeven container bv. docker stop getting-started-todo-app
+![image](https://github.com/user-attachments/assets/14a3909c-fd34-4e66-af88-4019dea91b65)
 
 1.3.6 docker rm : Verwijderd de aangeveven container bv. docker rm angry_carson
 ![image](https://github.com/user-attachments/assets/7752427f-f5db-4aab-b202-8cc93256dea6)
