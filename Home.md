@@ -72,7 +72,7 @@ Je hebt voor dit commando meerdere opties:
 1.3.10 docker-compose : Dit commando is een tool voor het definiëren en het runnen van meerdere containers gebruikt makende van een YAML file
 ![image](https://github.com/user-attachments/assets/f31d0659-80f1-48fb-9664-33d380986dcc)
 
-###1.4 DockerFile
+### 1.4 DockerFile
 
 
 
