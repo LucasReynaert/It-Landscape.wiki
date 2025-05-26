@@ -27,14 +27,12 @@ Nu hebt u Docker geïnstalleerd en bent u klaar om het te gebruiken. U kan event
 
 ### 1.3 Basiscommando’s
 
-1.3.1 docker run
-Dit is een commando dat word gebruikt om een nieuwe container te starten gebaseerd op een specifieke image
+1.3.1 docker run : Dit is een commando dat word gebruikt om een nieuwe container te starten gebaseerd op een specifieke image
 bv. docker run hello-world
 
 ![image](https://github.com/user-attachments/assets/5376c2e8-7235-4b5a-a9f4-eab622d6588e)
 
-1.3.2 docker build
-Dit commando maakt een nieuwe Docker image gebaseerd op de Dockerfile in u directory 
+1.3.2 docker build : Dit commando maakt een nieuwe Docker image gebaseerd op de Dockerfile in u directory 
 
 bv. docker build -t test
 
@@ -48,14 +46,17 @@ Je hebt voor dit commando ook meerdere opties:
 * --pull : Forceer het pullen van de nieuwste versie van de image
 * -q of --quiet: Minimaliseert de output
 
-1.3.3 docker images
-Dit commando lijst al de Docker images op u pc
+1.3.3 docker images : Dit commando lijst al de Docker images op u pc
 ![image](https://github.com/user-attachments/assets/7fc17abe-ec42-443f-9e4e-636c92ea1252)
 
-1.3.4 docker ps
-Dit commando lijst al de actieve containers
+1.3.4 docker ps : Dit commando lijst al de actieve containers
 ![image](https://github.com/user-attachments/assets/f54336ea-6ebf-4107-9485-51ebfc5b126b)
 
-1.3.5 docker stop
+1.3.5 docker stop : Stopt de aangegeven container bv. docker stop getting-started-todo-app
+
+1.3.6 docker rm : Verwijderd de aangeveven container bv. docker rm angry_carson
+![image](https://github.com/user-attachments/assets/7752427f-f5db-4aab-b202-8cc93256dea6)
+
+
 
 
