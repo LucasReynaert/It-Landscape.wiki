@@ -111,7 +111,7 @@ Hier zijn nog een paar commando's:
 
 Hieronder is een voorbeeld van een docker-compose.yml-bestand:
 
-`services:
+` services:
   app:
     image: node:18-alpine  # Gebruikt Node.js versie 18 met Linux (Alpine)
     command: sh -c "yarn install && yarn run dev"  # Installeert dependencies en start de applicatie in dev-mode
@@ -135,6 +135,6 @@ Hieronder is een voorbeeld van een docker-compose.yml-bestand:
       MYSQL_DATABASE: todos  # Maakt automatisch een database aan met de naam 'todos'
 
 volumes:
-  todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens`
+  todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens `
 
 
