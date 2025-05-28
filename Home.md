@@ -136,6 +136,8 @@ services:
 
 volumes:
   todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens 
+
 </code>
+
 
 
