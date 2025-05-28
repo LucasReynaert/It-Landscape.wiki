@@ -97,9 +97,50 @@ CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080"] //de inst
 
 ### 1.5 Docker Compose
 
+Docker Compose is een tool waarmee je meerdere containers kunt runnen en beheren met één configuratiebestand (docker-compose.yml). Compose maakt het makkelijk om je services, volumes en netwerken te beheren in één YAML-bestand. Deze tool is ideaal voor developers die meerdere dingen tegelijk willen draaien, zoals een backend, database en frontend. Je werkt zo volledig in isolatie, waardoor je geen compatibiliteitsproblemen hebt met verschillende versies. Hiermee kun je ook makkelijk productiesystemen simuleren. Je gebruikt deze tool met het commando:
+docker compose up, en sluit het af met:
+docker compose down.
+
+Hier zijn nog een paar commando's:
+
+    docker compose logs : Dit commando laat je alle logs bekijken
+
+    docker compose logs -f : Dit commando laat je live logs volgen
+
+    docker compose exec web bash : Dit commando opent een shell in een container
+
+    docker compose up db : Dit commando start slechts één container
+
+    docker compose up -d : Dit commando laat alles op de achtergrond draaien
+
+Hieronder is een voorbeeld van een docker-compose.yml-bestand:
 
 
+services:
+  app:
+    image: node:18-alpine  # Gebruikt Node.js versie 18 met Linux (Alpine)
+    command: sh -c "yarn install && yarn run dev"  # Installeert dependencies en start de applicatie in dev-mode
+    ports:
+      - 127.0.0.1:3000:3000  # Verbindt poort 3000 van de container met poort 3000 op de host
+    working_dir: /app  # Zet de werkmap in de container op /app
+    volumes:
+      - ./:/app  # Mount de huidige map naar de /app map in de container
+    environment:
+      MYSQL_HOST: mysql  # Verwijst naar de mysql-container
+      MYSQL_USER: root  # Gebruikt de rootgebruiker
+      MYSQL_PASSWORD: secret  # Stelt het wachtwoord in op 'secret'
+      MYSQL_DB: todos  # De naam van de database die gebruikt wordt
 
+  mysql:
+    image: mysql:8.0  # Gebruikt MySQL versie 8.0
+    volumes:
+      - todo-mysql-data:/var/lib/mysql  # Slaat de databasegegevens op in het genoemde volume
+    environment:
+      MYSQL_ROOT_PASSWORD: secret  # Stelt het wachtwoord in op 'secret'
+      MYSQL_DATABASE: todos  # Maakt automatisch een database aan met de naam 'todos'
+
+volumes:
+  todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens
 
 
 
