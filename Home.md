@@ -111,13 +111,13 @@ Hier zijn nog een paar commando's:
 
 Hieronder is een voorbeeld van een docker-compose.yml-bestand:
 
-services:
-> app:
-> > image: node:18-alpine  # Gebruikt Node.js versie 18 met Linux (Alpine)
-> > command: sh -c "yarn install && yarn run dev"  # Installeert dependencies en start de applicatie in dev-mode
-> > ports:
-> > > - 127.0.0.1:3000:3000  # Verbindt poort 3000 van de container met poort 3000 op de host
-> > working_dir: /app  # Zet de werkmap in de container op /app
+`services:
+  app:
+    image: node:18-alpine  # Gebruikt Node.js versie 18 met Linux (Alpine)
+    command: sh -c "yarn install && yarn run dev"  # Installeert dependencies en start de applicatie in dev-mode
+    ports:
+      - 127.0.0.1:3000:3000  # Verbindt poort 3000 van de container met poort 3000 op de host
+    working_dir: /app  # Zet de werkmap in de container op /app
     volumes:
       - ./:/app  # Mount de huidige map naar de /app map in de container
     environment:
@@ -135,7 +135,6 @@ services:
       MYSQL_DATABASE: todos  # Maakt automatisch een database aan met de naam 'todos'
 
 volumes:
-  todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens
-
+  todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens'
 
 
