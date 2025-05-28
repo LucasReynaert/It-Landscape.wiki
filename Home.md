@@ -125,6 +125,7 @@ services:
       MYSQL_USER: root  # Gebruikt de rootgebruiker
       MYSQL_PASSWORD: secret  # Stelt het wachtwoord in op 'secret'
       MYSQL_DB: todos  # De naam van de database die gebruikt wordt
+</code>
 <code>
   mysql:
     image: mysql:8.0  # Gebruikt MySQL versie 8.0
@@ -133,11 +134,12 @@ services:
     environment:
       MYSQL_ROOT_PASSWORD: secret  # Stelt het wachtwoord in op 'secret'
       MYSQL_DATABASE: todos  # Maakt automatisch een database aan met de naam 'todos'
-
+</code>
+<code>
 volumes:
   todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens 
-
 </code>
+
 
 
 
