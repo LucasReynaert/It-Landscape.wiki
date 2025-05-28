@@ -73,20 +73,20 @@ Je hebt voor dit commando meerdere opties:
 ![image](https://github.com/user-attachments/assets/f31d0659-80f1-48fb-9664-33d380986dcc)
 
 ### 1.4 DockerFile
-
+Een Dockerfile is een blauwdruk van een Docker container. Hierin word stap voor stap beschreven hoe u docker container moet opgemaakt worden.
 voorbeeld van een DockerFile.
 FROM python:3.12
 WORKDIR /usr/local/app
 
-# Install the application dependencies
+
 COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy in the source code
+
 COPY src ./src
 EXPOSE 5000
 
-# Setup an app user so the container doesn't run as the root user
+
 RUN useradd app
 USER app
 
