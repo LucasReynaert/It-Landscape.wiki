@@ -103,15 +103,11 @@ docker compose down.
 
 Hier zijn nog een paar commando's:
 
-    docker compose logs : Dit commando laat je alle logs bekijken
-
-    docker compose logs -f : Dit commando laat je live logs volgen
-
-    docker compose exec web bash : Dit commando opent een shell in een container
-
-    docker compose up db : Dit commando start slechts één container
-
-    docker compose up -d : Dit commando laat alles op de achtergrond draaien
+* docker compose logs : Dit commando laat je alle logs bekijken
+* docker compose logs -f : Dit commando laat je live logs volgen
+* docker compose exec web bash : Dit commando opent een shell in een container
+* docker compose up db : Dit commando start slechts één container
+* docker compose up -d : Dit commando laat alles op de achtergrond draaien
 
 Hieronder is een voorbeeld van een docker-compose.yml-bestand:
 
