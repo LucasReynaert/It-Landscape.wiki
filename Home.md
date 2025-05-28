@@ -76,24 +76,26 @@ Je hebt voor dit commando meerdere opties:
 
 
 Een Dockerfile is een blauwdruk van een Docker container. Hierin word stap voor stap beschreven hoe u docker container moet opgemaakt worden.
-voorbeeld van een DockerFile.
+Hier is een voorbeeld van een DockerFile.
 
-FROM python:3.12
-WORKDIR /usr/local/app
-
-
-COPY requirements.txt ./
-RUN pip install --no-cache-dir -r requirements.txt
+FROM python:3.12 //gebruik python 3.12
+WORKDIR /usr/local/app //zet het pad naar /usr/local/app
 
 
-COPY src ./src
-EXPOSE 5000
+COPY requirements.txt ./ //kopieer requirements.txt naar werk directory
+RUN pip install --no-cache-dir -r requirements.txt //installeer python dependencies
 
 
-RUN useradd app
-USER app
+COPY src ./src //kopieer de source naar de container map
+EXPOSE 5000 //de container luistert naar poort 5000
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080"]
+
+RUN useradd app //maak een gebruiker app aan
+USER app //zet gebruiker naar app zodat je in cmd niet de root bent(dit is veiliger)
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080"] //de instructie om de container te starten
+
+### 1.5 Docker Compose
 
 
 
