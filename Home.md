@@ -125,7 +125,7 @@ services:
       MYSQL_USER: root  # Gebruikt de rootgebruiker
       MYSQL_PASSWORD: secret  # Stelt het wachtwoord in op 'secret'
       MYSQL_DB: todos  # De naam van de database die gebruikt wordt
-
+<code>
   mysql:
     image: mysql:8.0  # Gebruikt MySQL versie 8.0
     volumes:
