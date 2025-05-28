@@ -135,6 +135,6 @@ Hieronder is een voorbeeld van een docker-compose.yml-bestand:
       MYSQL_DATABASE: todos  # Maakt automatisch een database aan met de naam 'todos'
 
 volumes:
-  todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens'
+  todo-mysql-data:  # Definieert een volume voor permanente opslag van de MySQL-gegevens`
 
 
