@@ -1,3 +1,3 @@
 ## CMS
 
-### 1. Inleiding to Drupal
+### 1. Inleiding tot Drupal
