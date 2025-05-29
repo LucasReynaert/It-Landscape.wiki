@@ -54,6 +54,9 @@ En vul de velden in met u aangemaakte MySQL database die je in u commando hebt g
 
 Nu komen we op dit scherm en is alles gereed om te beginnen :)
 ![image](https://github.com/user-attachments/assets/4bdab277-a133-45f4-aa60-6348c78bc2bc)
+![image](https://github.com/user-attachments/assets/9ebd2003-d14d-4171-a637-60b40b80bf0d)
+
+### 3. Jouw cv pagina
 
 
 
