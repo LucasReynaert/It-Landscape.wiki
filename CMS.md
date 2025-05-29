@@ -37,4 +37,4 @@ docker run -d --name drupalDB  --network cv-network -p 3306:3306  -e MYSQL_DATAB
 </code>
 ![image](https://github.com/user-attachments/assets/25623c68-7756-4a62-ae45-3f6a138976a2)
 
-2.4 Nu kunnen we op de site gaan met 
+2.4 Nu kunnen we op de site gaan met http://localhost:8080
