@@ -25,4 +25,12 @@ Populaire websites die Drupal gebruiken:
 2.1 We starten met docker op te starten en een network aan te maken met "docker network create"
 ![image](https://github.com/user-attachments/assets/f27eb904-67e4-48ee-9d69-5bed6138a0de)
 
-Zo maken we een network waar we onze drupal en database in kunnen zetten zodat ze makkelijk kunnen communiceren.
+Zo maken we een network waar we onze Drupal en database in kunnen zetten zodat ze makkelijk kunnen communiceren.
+
+
+2.2 Nu maken we een Drupal container aan met "docker run --name cv --network cv-network  -p 8080:80 -d drupal"
+![image](https://github.com/user-attachments/assets/cf18a19b-5ea8-417d-9f27-3efcd70960d4)
+
+2.3 Nu dat we onze Drupal container hebben maken we een MySql container aan op het zelfde network met 
+
+"docker run -d --name drupalDB  --network some-network -p 3306:3306  -e MYSQL_DATABASE=drupal -e MYSQL_USER=user -e MYSQL_PASSWORD=password -e MYSQL_ROOT_PASSWORD=password mysql:8"
