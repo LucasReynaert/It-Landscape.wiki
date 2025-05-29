@@ -2,20 +2,24 @@
 
 ### 1. Inleiding tot Drupal
 
-Drupal is een gratis opensource content-management framework. Ik heb deze gekozen omdat dit een flexible en krachtige cms is en is makkelijk te maken.
+Drupal is een gratis en open-source contentmanagementframework. Ik heb dit gekozen omdat het een flexibel en krachtig CMS is dat gemakkelijk te gebruiken en aan te passen is.
 
-Hier zijn een paar belangrijke concepten van Drupal: 
-* Elk individuele inhoud is een "node" 
-* Een diep gebruikersbeheer met veel rollen en rechten voor het makkelijk te beheren
-* Modules toevoegen voor het makkelijk uitbreiden van de website
-* Makkelijk het thema van de site veranderen met themes
+Hier zijn een paar belangrijke concepten van Drupal:
+* Elke afzonderlijke inhoud is een node
+* Uitgebreid gebruikersbeheer met verschillende rollen en rechten, waardoor het beheer eenvoudig is
+* Mogelijkheid om modules toe te voegen om de website eenvoudig uit te breiden
+* Het uiterlijk van de site is gemakkelijk aan te passen met themes
 
-Achterliggende programmeertaal:
-*  PHP
-*  Twig
+Achterliggende programmeertalen:
+* PHP
+* Twig
 
-Populaire website die Drupal gebruiken:
-*  Tesla: https://Tesla.com/
-*  Nokia: https://Nokia.com/
-*  NASA: https://www.nasa.gov/ 
-*  Amnesty International: https://www.amnesty.org/
+Populaire websites die Drupal gebruiken:
+
+    [Tesla](https://www.tesla.com/)
+
+    [Nokia](https://www.nokia.com/)
+
+    [NASA](https://www.nasa.gov/)
+
+    [Amnesty International](https://www.amnesty.org/)
