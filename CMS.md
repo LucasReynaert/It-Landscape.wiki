@@ -20,4 +20,4 @@ Populaire websites die Drupal gebruiken:
 *  NASA: https://www.nasa.gov/ 
 *  Amnesty International: https://www.amnesty.org/
 
-### Opstart instructies
+### 2. Opstart instructies
