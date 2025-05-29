@@ -48,8 +48,13 @@ En vul de velden in met u aangemaakte MySQL database die je in u commando hebt g
 * databasewachtwoord: password
 * host: drupalDB
 * poortnummer: 3306
+![image](https://github.com/user-attachments/assets/75ae7043-c25b-464f-83e4-9b75c27cec6e)
+2.6 Vul nu nog dit in met u gewenste gegevens
+![image](https://github.com/user-attachments/assets/9b1d3009-1489-4fb3-89de-1ff870f05dba)
 
 Nu komen we op dit scherm en is alles gereed om te beginnen :)
-![image](https://github.com/user-attachments/assets/75ae7043-c25b-464f-83e4-9b75c27cec6e)
+![image](https://github.com/user-attachments/assets/4bdab277-a133-45f4-aa60-6348c78bc2bc)
+
+
 
 
