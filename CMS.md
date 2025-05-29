@@ -23,5 +23,5 @@ Populaire websites die Drupal gebruiken:
 ### 2. Opstart instructies
 
 2.1 We starten met docker op te starten en een network aan te maken met "docker network create"
-![image](https://github.com/user-attachments/assets/7e1b4b38-ff11-47e7-982b-0c29eb79d2fc)
+![image](https://github.com/user-attachments/assets/cfdc0244-ed4f-4489-9ed0-d5907aab9c02)
 Zo maken we een network waar we onze drupal en database in kunnen zetten zodat ze makkelijk kunnen communiceren.
