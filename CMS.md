@@ -33,7 +33,8 @@ Zo maken we een network waar we onze Drupal en database in kunnen zetten zodat z
 
 2.3 Nu dat we onze Drupal container hebben maken we een MySql container aan op het zelfde network met 
 <code>
-docker run -d --name drupalDB  --network some-network -p 3306:3306  -e MYSQL_DATABASE=drupal -e MYSQL_USER=user -e MYSQL_PASSWORD=password -e MYSQL_ROOT_PASSWORD=password mysql:8
+docker run -d --name drupalDB  --network cv-network -p 3306:3306  -e MYSQL_DATABASE=drupal -e MYSQL_USER=user -e MYSQL_PASSWORD=password -e MYSQL_ROOT_PASSWORD=password mysql:8
 </code>
 ![image](https://github.com/user-attachments/assets/fff0e7c9-fa51-4575-8e20-8707b4b89533)
 
+2.4 Nu kunnen we op de site gaan met 
