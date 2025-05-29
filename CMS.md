@@ -49,3 +49,7 @@ En vul de velden in met u aangemaakte MySQL database die je in u commando hebt g
 * host: drupalDB
 * poortnummer: 3306
 
+Nu komen we op dit scherm en is alles gereed om te beginnen :)
+![image](https://github.com/user-attachments/assets/75ae7043-c25b-464f-83e4-9b75c27cec6e)
+
+
