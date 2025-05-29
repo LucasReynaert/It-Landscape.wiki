@@ -15,11 +15,7 @@ Achterliggende programmeertalen:
 * Twig
 
 Populaire websites die Drupal gebruiken:
-
-    [Tesla](https://www.tesla.com/)
-
-    [Nokia](https://www.nokia.com/)
-
-    [NASA](https://www.nasa.gov/)
-
-    [Amnesty International](https://www.amnesty.org/)
+*  Tesla: https://Tesla.com/
+*  Nokia: https://Nokia.com/
+*  NASA: https://www.nasa.gov/ 
+*  Amnesty International: https://www.amnesty.org/
