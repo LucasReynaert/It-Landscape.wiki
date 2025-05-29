@@ -31,7 +31,7 @@ Zo maken we een network waar we onze Drupal en database in kunnen zetten zodat z
 2.2 Nu maken we een Drupal container aan met <code> docker run --name cv --network cv-network  -p 8080:80 -d drupal </code>
 ![image](https://github.com/user-attachments/assets/cf18a19b-5ea8-417d-9f27-3efcd70960d4)
 
-2.3 Nu dat we onze Drupal container hebben maken we een MySql container aan op het zelfde network met 
+2.3 Nu dat we onze Drupal container hebben maken we een MySQL container aan op het zelfde network met 
 <code>
 docker run -d --name drupalDB  --network cv-network -p 3306:3306  -e MYSQL_DATABASE=drupal -e MYSQL_USER=user -e MYSQL_PASSWORD=password -e MYSQL_ROOT_PASSWORD=password mysql:8
 </code>
@@ -39,4 +39,13 @@ docker run -d --name drupalDB  --network cv-network -p 3306:3306  -e MYSQL_DATAB
 
 2.4 Nu kunnen we op de site gaan met http://localhost:8080 en krijgen we dit te zien
 ![image](https://github.com/user-attachments/assets/d0330a39-38ed-4807-9801-732dca4b0f28)
+
+2.5 Selecteer nu u preferenties tot dat u dit krijgt te zien:
+![image](https://github.com/user-attachments/assets/48b88ec6-0a51-4011-a95e-aff7f35d8e49)
+En vul de velden in met u aangemaakte MySQL database die je in u commando hebt gegeven bij het voorbeeld was dat:
+* databasenaam: drupal
+* databasegebruikersnaam: user
+* databasewachtwoord: password
+* host: drupalDB
+* poortnummer: 3306
 
