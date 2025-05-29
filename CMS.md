@@ -19,3 +19,5 @@ Populaire websites die Drupal gebruiken:
 *  Nokia: https://Nokia.com/
 *  NASA: https://www.nasa.gov/ 
 *  Amnesty International: https://www.amnesty.org/
+
+### Opstart instucties
