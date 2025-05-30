@@ -56,11 +56,19 @@ Nu komen we op dit scherm en is alles gereed om te beginnen :)
 ![image](https://github.com/user-attachments/assets/4bdab277-a133-45f4-aa60-6348c78bc2bc)
 ![image](https://github.com/user-attachments/assets/9ebd2003-d14d-4171-a637-60b40b80bf0d)
 
-### 3. Jouw cv pagina
+### 3. Jouw CV pagina
 Om te beginnen met inhoud toe te voegen op mijn Drupal pagina navigeer ik mij naar de beheren pagina en dan inhoud.
 ![afbeelding](https://github.com/user-attachments/assets/94cd0aba-d4e1-4cc3-9f3f-7e5dbf60c921)
 
-Nu druk ik op inhoud toevoegen en druk ik op simpele pagina.
+Nu druk ik op inhoud toevoegen en druk ik op eenvoudige pagina.
+![afbeelding](https://github.com/user-attachments/assets/c941c035-1044-4dae-941b-6b1ed552bd46)
+
+En hier kan je alles toevoegen wat je voor u CV pagina nodig heb.
+![afbeelding](https://github.com/user-attachments/assets/009c175e-e7c4-4548-bd4e-8518b4f6e50e)
+
+Hier is mijn afgewerkte CV pagina:
+
+
  
 
 
