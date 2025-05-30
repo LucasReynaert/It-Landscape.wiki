@@ -73,6 +73,7 @@ Om een blok toe te voegen druk je op blokken. Dit werkt exact hetzelfde als bij 
 
 
 Hier is mijn afgewerkte CV pagina:
+
 ![afbeelding](https://github.com/user-attachments/assets/c6c9df99-3b08-4052-a30a-90cc3174f5a2)
 
 
