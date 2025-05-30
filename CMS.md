@@ -66,7 +66,16 @@ Nu druk ik op inhoud toevoegen en druk ik op eenvoudige pagina.
 En hier kan je alles toevoegen wat je voor u CV pagina nodig heb.
 ![afbeelding](https://github.com/user-attachments/assets/009c175e-e7c4-4548-bd4e-8518b4f6e50e)
 
+Om een blok toe te voegen druk je op blokken. Dit werkt exact hetzelfde als bij een pagina, voeg er één toe en dan bij structuur kan je die op de gewenste plek plaatsen.
+![afbeelding](https://github.com/user-attachments/assets/a0c83089-f599-47bc-b91d-60dd55addebe)
+![afbeelding](https://github.com/user-attachments/assets/55c55fdc-d7ed-44ca-8ab2-4370fc69d8e9)
+
+
+
 Hier is mijn afgewerkte CV pagina:
+![afbeelding](https://github.com/user-attachments/assets/c6c9df99-3b08-4052-a30a-90cc3174f5a2)
+
+
 
 
  
