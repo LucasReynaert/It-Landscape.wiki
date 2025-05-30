@@ -10,7 +10,7 @@ Schaalbaarheid: Werkt heel goed met grote hoeveelheden data (horizontale scaling
 
 Snellere ontwikkeling: Zie flexibiliteit
 
-Snelheid: MongoDB is 100 keer sneller dan een relationele database
+Snelheid: MongoDB is veel sneller dan een relationele database
 
 **1.2 Praktische toepassingen van MongoDB:**
 
