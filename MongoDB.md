@@ -1,7 +1,7 @@
 ### 1. Inleiding tot MongoDB
 MongoDB is een database die data opslaat in een flexibel document-gebaseerd formaat (zoals JSON). In de plaats van tabellen gebruikt MongoDB een collectie van documenten, waarin data wordt opgeslagen als sleutel-waardeparen (elke sleutel is gekoppeld aan een specifieke waarde).
 
-**Voordelen van een NoSQL database:**
+**1.1 Voordelen van een NoSQL database:**
 
 Flexibiliteit: Geen vaste schema's, makkelijk aan te passen
 
@@ -12,7 +12,7 @@ Snellere ontwikkeling: Zie flexibiliteit
 
 Snelheid: MongoDB is 100 keer sneller dan een relationele database
 
-**Praktische toepassingen van MongoDB:**
+**1.2 Praktische toepassingen van MongoDB:**
 
 Product data management: MongoDB is perfect voor product data management. Het maakt het mogelijk om alle data te beheren in één groot centraal systeem.
 
