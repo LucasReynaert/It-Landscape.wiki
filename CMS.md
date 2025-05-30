@@ -60,7 +60,7 @@ Nu komen we op dit scherm en is alles gereed om te beginnen :)
 Om te beginnen met inhoud toe te voegen op mijn Drupal pagina navigeer ik mij naar de beheren pagina en dan inhoud.
 ![afbeelding](https://github.com/user-attachments/assets/94cd0aba-d4e1-4cc3-9f3f-7e5dbf60c921)
 
-Nu druk ik op inhoud toevoegen en druk ik op artikel.
+Nu druk ik op inhoud toevoegen en druk ik op simpele pagina.
  
 
 
