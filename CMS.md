@@ -57,8 +57,10 @@ Nu komen we op dit scherm en is alles gereed om te beginnen :)
 ![image](https://github.com/user-attachments/assets/9ebd2003-d14d-4171-a637-60b40b80bf0d)
 
 ### 3. Jouw cv pagina
-Om te beginnen om de inhoud van mijn Drupal pagina navigeer ik mij naar de beheren pagina en dan inhoud.
+Om te beginnen met inhoud toe te voegen op mijn Drupal pagina navigeer ik mij naar de beheren pagina en dan inhoud.
 ![afbeelding](https://github.com/user-attachments/assets/94cd0aba-d4e1-4cc3-9f3f-7e5dbf60c921)
+
+Nu druk ik op inhoud toevoegen en druk ik op artikel.
  
 
 
