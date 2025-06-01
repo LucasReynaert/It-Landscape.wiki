@@ -115,7 +115,7 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 
 Voor schaalbaarheid go ik docker compose gebruiken met deze docker-compose file:
 <code>
-version: '3'
+version: 
 services:
   mongo1:
     hostname: mongo1
@@ -162,6 +162,11 @@ networks:
   mongo-network:
     driver: bridge 
 </code>
+bron:(https://codezup.com/mongodb-docker-scalable-cluster-deployment-guide/)
+Na deze file te runnen met docker compose up heb ik 3 mongoDB containers runnen.
+![image](https://github.com/user-attachments/assets/b12c68ff-49f8-4f7d-8287-f81efe92eae4)
+Nu maken we een replica set(een groep van containers die samen een cluster vormen) door in één van onze mongoDB containers te gaan.
+
 
 
 
