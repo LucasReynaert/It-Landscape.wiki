@@ -113,7 +113,7 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 **2. Back-up terugzetten: om deze backup dan te gebruiken gebruik je: <code>docker exec -i database mongorestore /data/backup</code>**
 ![image](https://github.com/user-attachments/assets/36c7dc0f-6152-403d-b816-3baeb2cd2848)
 
-**3. Schaalbaarheid
+**3. Schaalbaarheid**
 
 Voor schaalbaarheid go ik docker compose gebruiken met deze docker-compose file:
 <code>
@@ -195,6 +195,16 @@ En nu hebben we een cluster van mongoDB containers.
 
 Het voordeel van een cluster is dat je al u data verspreid over meerdere servers en een hoge beschikbaarheid hebt(als een server uitvalt neemt de andere het over).
 
+**4. Volumes**
+Om te beginnen met volumes maken we er eerst één aan met <code>docker volume create mongo-VOL</code>
+
+![image](https://github.com/user-attachments/assets/911b0c2c-9f0a-4ffb-9f8d-9bd419b3b65b)
+
+En nu koppelen we een MongoDB container met onze volume met <code>docker run -d --name mongoVOL -v mongo-VOL:/data/db  mongo</code>
+* -v mongo-data:/data/db koppelt het volume mongo-VOL aan de container in map /data/db
+![image](https://github.com/user-attachments/assets/890b4c68-cc4c-4133-b092-0c5d3a9bb090)
+
+Nu blijft mijn data op dat volume staan zelfs verwijder ik mijn container.
 
 
 
