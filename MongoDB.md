@@ -85,7 +85,17 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 
 **C. Bijkomstige installaties voor beheer**
 
-**1. Voor mijn beheer software ga ik mongo express gebruiken u kan dat downloaden met dit commando: <code>docker run -d  --name mongo-express  --link database:mongo  -p 8080:80  -e ME_CONFIG_MONGODB_SERVER=mongo -e ME_CONFIG_BASICAUTH_USERNAME=admin  -e ME_CONFIG_BASICAUTH_PASSWORD=password  mongo-express</code>**
+**1. Voor mijn beheer software ga ik mongo express gebruiken u kan dat downloaden met dit commando: <code>docker run -d  --name mongo-express  --link database:mongo  -p 8081:8081  -e ME_CONFIG_MONGODB_SERVER=mongo -e ME_CONFIG_BASICAUTH_USERNAME=admin  -e ME_CONFIG_BASICAUTH_PASSWORD=password  mongo-express</code>**
+* -p 8081:8081: mongo express luistert op poort 8081
+* --link database:mongo: mongo express wordt gelinkt met mijn bestaande database container
+* -e ME_CONFIG_MONGODB_SERVER=mongo -e ME_CONFIG_BASICAUTH_USERNAME=admin  -e ME_CONFIG_BASICAUTH_PASSWORD=password: geeft alles mee zoals database username en password
+
+![image](https://github.com/user-attachments/assets/01999cf7-bf00-4637-af03-2d5fc0443078)
+
+**2. Na dat te runnen kunnen we via http://localhost:8081/ op onze beheer software met username: admin en password: password**
+
+![image](https://github.com/user-attachments/assets/9eeeeb1a-c0e9-4f8b-8bb1-5a76ecad53f1)
+
 
 
 
