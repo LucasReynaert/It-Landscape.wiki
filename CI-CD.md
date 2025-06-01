@@ -34,9 +34,9 @@ En nu dat je pushed of gepulled wordt loopt deze test automatisch.
 ![image](https://github.com/user-attachments/assets/1238febf-6adb-4500-b03e-201ab9b5a7bf)
 
 Hieronder heb ik mijn yml file aangepast zodat de frontend getest word:
-<code>
 
-name: CI Pipeline
+
+<code>name: CI Pipeline
 
 #Deze workflow draait bij elke push of pull request naar de main branch
 on:
