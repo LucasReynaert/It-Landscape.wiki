@@ -19,4 +19,15 @@ Product data management: MongoDB is perfect voor product data management. Het ma
 FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interactieve service te bieden aan gebruikers.
 
 ### 2. Installatie
-1. Om te beginnen met de installatie run je dit commando : <code>$ docker run --name some-mongo -d mongo:tag</code>
+**A:**
+**1. Om te beginnen met de installatie run je dit commando :** <code>docker run --name Database -d mongo:tag</code>
+* --name is de naam dat je geeft aan u container
+* mongo:tag is de versie van MongoDB en als je tag weglaat is het automatisch de laatste versie
+![image](https://github.com/user-attachments/assets/5c251eaa-f104-41bf-bf4e-b27ae58b4228)
+
+**2. Na dat kunnen we controleren of MongoDB draait:** <code>docker ps</code>
+![image](https://github.com/user-attachments/assets/2ba1f0e8-0c4e-4c57-8a20-482be1776250)
+
+**3. Nu connecteren we met onze nieuwe database:** <code>docker exec -it database bash</code>
+![image](https://github.com/user-attachments/assets/09ce97eb-d920-49fb-85b7-9619fb904c6d)
+
