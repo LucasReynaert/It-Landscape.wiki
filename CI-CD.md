@@ -37,7 +37,7 @@ Hieronder heb ik mijn yml file aangepast zodat de frontend getest word:
 <code>
 name: CI Pipeline
 
-# Deze workflow draait bij elke push of pull request naar de main branch
+#Deze workflow draait bij elke push of pull request naar de main branch
 on:
   push:
     branches: ["main"]
@@ -46,7 +46,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest # Draait op een Ubuntu VM
+    runs-on: ubuntu-latest #Draait op een Ubuntu VM
 
     steps:
       #haal de code uit de repository
