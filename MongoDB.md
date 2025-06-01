@@ -113,7 +113,8 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 ![image](https://github.com/user-attachments/assets/36c7dc0f-6152-403d-b816-3baeb2cd2848)
 **3. Schaalbaarheid
 
-Voor schaalbaarheid go ik docker compose gebruiken met deze docker-compose file:<code>
+Voor schaalbaarheid go ik docker compose gebruiken met deze docker-compose file:
+<code>
 version: '3'
 services:
   mongo1:
@@ -127,7 +128,7 @@ services:
     command: ["mongod", "--replSet", "rs0", "--dbpath", "/data/db"]
     networks:
       - mongo-network
-
+</code><code>
   mongo2:
     hostname: mongo2
     container_name: mongo2
@@ -139,7 +140,7 @@ services:
     command: ["mongod", "--replSet", "rs0", "--dbpath", "/data/db"]
     networks:
       - mongo-network
-
+</code><code>
   mongo3:
     hostname: mongo3
     container_name: mongo3
@@ -151,7 +152,7 @@ services:
     command: ["mongod", "--replSet", "rs0", "--dbpath", "/data/db"]
     networks:
       - mongo-network
-
+</code><code>
 volumes:
   mongo_data1:
   mongo_data2:
