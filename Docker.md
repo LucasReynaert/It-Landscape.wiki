@@ -1,5 +1,3 @@
-## 1. Docker
-
 ### 1.1 Inleiding ![Docker-Emblem-2824623119](https://github.com/user-attachments/assets/dea8ce75-6771-43d3-9b82-f513a91d75a8)
 Docker is een open-source containerization platform waarin je je applicatie en dependencies in één pakketje stopt en dat noem je een container. Dit wordt gebruikt om het eeuwenoude probleem op te lossen waarin de applicatie werkt op de developers computer maar niet op de server. Containers zijn licht en kunnen makkelijk verplaatst worden waardoor je Docker image (blauwdruk van je Docker container) op elke computer kan runnen als een Docker container zonder problemen.
 
