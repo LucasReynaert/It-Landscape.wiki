@@ -157,7 +157,7 @@ volumes:
   mongo_data1:
   mongo_data2:
   mongo_data3:
-
+</code><code>
 networks:
   mongo-network:
     driver: bridge 
