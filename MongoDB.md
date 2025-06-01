@@ -111,6 +111,57 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 ![image](https://github.com/user-attachments/assets/c9b21ec2-c458-4e70-a168-9a4a1e087c8b)
 **2. Back-up terugzetten: om deze backup dan te gebruiken gebruik je: <code>docker exec -i database mongorestore /data/backup</code>**
 ![image](https://github.com/user-attachments/assets/36c7dc0f-6152-403d-b816-3baeb2cd2848)
+**3. Schaalbaarheid
+
+Voor schaalbaarheid go ik docker compose gebruiken met deze docker-compose file:<code>
+version: '3'
+services:
+  mongo1:
+    hostname: mongo1
+    container_name: mongo1
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data1:/data/db
+    command: ["mongod", "--replSet", "rs0", "--dbpath", "/data/db"]
+    networks:
+      - mongo-network
+
+  mongo2:
+    hostname: mongo2
+    container_name: mongo2
+    image: mongo:latest
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongo_data2:/data/db
+    command: ["mongod", "--replSet", "rs0", "--dbpath", "/data/db"]
+    networks:
+      - mongo-network
+
+  mongo3:
+    hostname: mongo3
+    container_name: mongo3
+    image: mongo:latest
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo_data3:/data/db
+    command: ["mongod", "--replSet", "rs0", "--dbpath", "/data/db"]
+    networks:
+      - mongo-network
+
+volumes:
+  mongo_data1:
+  mongo_data2:
+  mongo_data3:
+
+networks:
+  mongo-network:
+    driver: bridge 
+</code>
+
 
 
 
