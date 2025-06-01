@@ -32,7 +32,7 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 **3. Nu connecteren we met onze nieuwe database:** <code>docker exec -it database mongosh</code>
 ![image](https://github.com/user-attachments/assets/c2c097e9-4f27-4b07-81cc-c523d372081c)
 
-**B. Voorbeelden van docker commando's voor het beheren van een MongoDB container**
+**B. Voorbeelden van docker commando's voor het beheren van een MongoDB container(alles is hoofdletter gevoelig)**
 
 **1. <code>show dbs</code>: Met dit commando toon je al de bestaande databases**
 
@@ -48,7 +48,55 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 ![image](https://github.com/user-attachments/assets/629a8990-2604-4601-be9d-ffe34e033ecc)
 
 **4. <code>db.name.insertone({naam:"Lucas",age:23})</code>: Voeg één document toe**
+
 ![image](https://github.com/user-attachments/assets/57bd34d1-d473-4bf8-a1c2-412b2fe212d6)
+
+**5. <code>show collections</code>: laat alle tabellen zien in mijn database**
+
+![image](https://github.com/user-attachments/assets/8fa38f6a-b719-4b02-be44-3ccb847bd7bb)
+
+**6. <code>db.name.find()</code>: toon alle tabellen in name**
+
+![image](https://github.com/user-attachments/assets/578c4ada-ad2a-4bb7-822d-cdc6ab35045e)
+
+**Je kan ook specifiek zoeken door bij find({}) een specifiek veld met en waarde in te geven**
+
+![image](https://github.com/user-attachments/assets/736f22e2-0d0e-46b9-bbaf-cca07aaebe3d)
+
+**7. <code>db.name.deleteOne({})</code>: verwijder een waarde uit tabel**
+
+![image](https://github.com/user-attachments/assets/9826c592-f6c3-486d-bbea-ecdc2df70d9d)
+
+**8. <code>db.name.updateOne({}{$set{}})</code>: update een waarde uit tabel met $set is de waarde die je wil updaten**
+
+![image](https://github.com/user-attachments/assets/f6b9e47a-4efd-4523-a531-48a152e1c2c1)
+
+**9. <code>db.stats()</code>: toon de statistieken van de huidige database**
+
+![image](https://github.com/user-attachments/assets/fd17d040-4170-4f31-a8c5-7d28ee06b224)
+
+**10. <code>db.name.drop()</code>: verwijder de tabel met de naam**
+
+![image](https://github.com/user-attachments/assets/da75ec0b-f6c3-4a4e-9f08-65979c84d23f)
+
+**11. <code>db.dropDatabase()</code>: verwijder de huidige database waarin je zit**
+
+![image](https://github.com/user-attachments/assets/52ec815f-aef7-4ad6-9d6b-313a760f2284)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
