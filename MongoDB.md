@@ -193,6 +193,8 @@ En nu hebben we een cluster van mongoDB containers.
 
 ![image](https://github.com/user-attachments/assets/52b702f1-badb-46ed-9784-b8d48b6f2144)
 
+Het voordeel van een cluster is dat je al u data verspreid over meerdere servers en een hoge beschikbaarheid hebt(als een server uitvalt neemt de andere het over).
+
 
 
 
