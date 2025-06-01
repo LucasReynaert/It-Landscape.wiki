@@ -18,3 +18,10 @@ Nu dat gebeurd is kunnen we beginnen met deze image in de repository te zetten d
 
 De eerste stap is om deze code in onze repository te zetten. Dus navigeer naar de map waar de image staat en zet deze in de repository.
 
+Navigeer nu naar github actions en selecteer "Docker Image".
+![image](https://github.com/user-attachments/assets/da6d5d7e-44dd-452c-9c6c-754eb40fe214)
+
+Als je op configure drukt krijg je een template.
+![image](https://github.com/user-attachments/assets/cbce646e-a534-45b6-9f77-782ba02a77bc)
+Druk op save en dan loopt deze action. Nu gaan we deze aanpassen dat als er iets gepushed word deze action runned.
+
