@@ -20,6 +20,7 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 
 ### 2. Installatie
 **A:**
+
 **1. Om te beginnen met de installatie run je dit commando :** <code>docker run --name Database -d mongo:tag</code>
 * --name is de naam dat je geeft aan u container
 * mongo:tag is de versie van MongoDB en als je tag weglaat is het automatisch de laatste versie
