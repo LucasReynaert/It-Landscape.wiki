@@ -105,6 +105,10 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 ![image](https://github.com/user-attachments/assets/7f14b2ae-e7c1-45ca-8a2c-06b0db0be090)
 
 ### 3. Beheer
+**1. Back-ups: voor een backup te maken heb je het commando <code>docker exec database mongodump --out /data/backup</code>**
+* Waarin database de naam is van de container
+* /data/backup is de map waar de backup komt te staan
+![image](https://github.com/user-attachments/assets/c9b21ec2-c458-4e70-a168-9a4a1e087c8b)
 
 
 
