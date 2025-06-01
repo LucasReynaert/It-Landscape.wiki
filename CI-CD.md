@@ -33,6 +33,44 @@ Druk op save en dan loopt deze action.
 En nu dat je pushed of gepulled wordt loopt deze test automatisch.
 ![image](https://github.com/user-attachments/assets/1238febf-6adb-4500-b03e-201ab9b5a7bf)
 
+Hieronder heb ik mijn yml file aangepast zodat de frontend getest word:
+<code>
+name: CI Pipeline
+
+# Deze workflow draait bij elke push of pull request naar de main branch
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest # Draait op een Ubuntu VM
+
+    steps:
+      #haal de code uit de repository
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js voor frontend
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Installeer frontend dependencies
+        working-directory: client
+        run: npm install
+
+      - name: Build frontend
+        working-directory: client
+        run: npm run build
+
+       - name: Build the Docker image
+         run: docker build . --file Dockerfile --tag my-image-name:$(date +%s)
+
+</code>
+
 
 
 
