@@ -34,4 +34,4 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 
 **B. Voorbeelden van docker commando's voor het beheren van een MongoDB container**
 
-**1. <code>show dbs</code>**
+**1. <code>show dbs</code>: Met dit commando toon je al de bestaande databases**
