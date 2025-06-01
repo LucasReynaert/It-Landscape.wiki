@@ -37,10 +37,14 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 **1. <code>show dbs</code>: Met dit commando toon je al de bestaande databases**
 ![image](https://github.com/user-attachments/assets/8fbc2640-4486-4993-9fcd-a7539327b582)
 **2. <code>use test</code>: Met dit commando wissel je data de db test en als die niet bestaat wordt die voor jou aangemaakt**
+
 ![image](https://github.com/user-attachments/assets/54a230ce-002e-4adc-b10b-8dc55033cf5e)
 ![image](https://github.com/user-attachments/assets/4d24416b-6da8-4df7-b07c-2c7b3d9bc420)
 **3. <code>db.createCollection("name")</code>: Zo maak je een collectie aan**
+
 ![image](https://github.com/user-attachments/assets/629a8990-2604-4601-be9d-ffe34e033ecc)
 **4. <code>db.name.insertone({naam:"Lucas",age:23})</code>: Voeg één document toe**
+![image](https://github.com/user-attachments/assets/57bd34d1-d473-4bf8-a1c2-412b2fe212d6)
+
 
 
