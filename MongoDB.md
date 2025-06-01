@@ -95,8 +95,18 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 **2. Na dat te runnen kunnen we via http://localhost:8081/ op onze beheer software met username: admin en password: password**
 ![image](https://github.com/user-attachments/assets/9eeeeb1a-c0e9-4f8b-8bb1-5a76ecad53f1)
 
-**3. Via de UI kunnen we alles beheren zoals een database toevoegen door vanboven een naam in te geven en op create database te klikken**
+**3. Via de UI kunnen we alles beheren zoals een database toevoegen door vanboven een naam in te geven en op CREATE DATABASE te klikken**
 ![image](https://github.com/user-attachments/assets/c914cad6-e13e-48db-bf59-aac77ef30170)
+
+**4. Deze kunnen we dan weer verder beheren door op VIEW te klikken en hier kunnen we van alles doen zoals data importeren,exporteren en verwijderen**
+![image](https://github.com/user-attachments/assets/d1fdabf8-cf8a-4730-8060-648c62199e02)
+
+**5. Hier kunnen we nog eens op VIEW klikken kunnen we data toevoegen,verwijderen en aanpassen**
+![image](https://github.com/user-attachments/assets/7f14b2ae-e7c1-45ca-8a2c-06b0db0be090)
+
+### 3. Beheer
+
+
 
 
 
