@@ -1,8 +1,8 @@
-### 1.1 Inleiding ![Docker-Emblem-2824623119](https://github.com/user-attachments/assets/dea8ce75-6771-43d3-9b82-f513a91d75a8)
+### 1 Inleiding ![Docker-Emblem-2824623119](https://github.com/user-attachments/assets/dea8ce75-6771-43d3-9b82-f513a91d75a8)
 Docker is een open-source containerization platform waarin je je applicatie en dependencies in één pakketje stopt en dat noem je een container. Dit wordt gebruikt om het eeuwenoude probleem op te lossen waarin de applicatie werkt op de developers computer maar niet op de server. Containers zijn licht en kunnen makkelijk verplaatst worden waardoor je Docker image (blauwdruk van je Docker container) op elke computer kan runnen als een Docker container zonder problemen.
 
 Docker is gemaakt in 2013 om deels VM's te vervangen door lichtere en snellere containers. Dit wordt gebruikt door AWS, Azure Cloud en nog veel andere grote en kleine bedrijven voor de portabiliteit van de applicatie en het makkelijke schaalbare aspect.
-### 1.2 Installatie
+### 2 Installatie
 Stap 1. Navigeer naar de https://www.docker.com/ website
 
 ![image](https://github.com/user-attachments/assets/4542a24d-04d3-4cfa-95ff-20bc9b882565)
@@ -19,14 +19,14 @@ Nu hebt u Docker geïnstalleerd en bent u klaar om het te gebruiken. U kan event
 
 ![image](https://github.com/user-attachments/assets/dffb5e0f-7578-474f-9054-5c1d189c3f3d)
 
-### 1.3 Basiscommando’s
+### 3 Basiscommando’s
 
-1.3.1 docker run : Dit is een commando dat word gebruikt om een nieuwe container te starten gebaseerd op een specifieke image
+3.1 docker run : Dit is een commando dat word gebruikt om een nieuwe container te starten gebaseerd op een specifieke image
 bv. docker run hello-world
 
 ![image](https://github.com/user-attachments/assets/5376c2e8-7235-4b5a-a9f4-eab622d6588e)
 
-1.3.2 docker build : Dit commando maakt een nieuwe Docker image gebaseerd op de Dockerfile in u directory 
+3.2 docker build : Dit commando maakt een nieuwe Docker image gebaseerd op de Dockerfile in u directory 
 
 bv. docker build -t test
 
@@ -40,33 +40,33 @@ Je hebt voor dit commando ook meerdere opties:
 * --pull : Forceer het pullen van de nieuwste versie van de image
 * -q of --quiet: Minimaliseert de output
 
-1.3.3 docker images : Dit commando lijst al de Docker images op u pc
+3.3 docker images : Dit commando lijst al de Docker images op u pc
 ![image](https://github.com/user-attachments/assets/7fc17abe-ec42-443f-9e4e-636c92ea1252)
 
-1.3.4 docker ps : Dit commando lijst al de actieve containers
+3.4 docker ps : Dit commando lijst al de actieve containers
 ![image](https://github.com/user-attachments/assets/f54336ea-6ebf-4107-9485-51ebfc5b126b)
 
-1.3.5 docker stop : Stopt de aangegeven container bv. docker stop getting-started-todo-app
+3.5 docker stop : Stopt de aangegeven container bv. docker stop getting-started-todo-app
 ![image](https://github.com/user-attachments/assets/14a3909c-fd34-4e66-af88-4019dea91b65)
 
-1.3.6 docker rm : Verwijderd de aangeveven container bv. docker rm angry_carson
+3.6 docker rm : Verwijderd de aangeveven container bv. docker rm angry_carson
 ![image](https://github.com/user-attachments/assets/7752427f-f5db-4aab-b202-8cc93256dea6)
 
-1.3.7 docker pull : Dit commando pulled de laatste docker image van een docker register bv. docker pull ubuntu
+3.7 docker pull : Dit commando pulled de laatste docker image van een docker register bv. docker pull ubuntu
 ![image](https://github.com/user-attachments/assets/dfb4c22f-e5a2-4ccb-9d65-2834db635b32)
 Je hebt voor dit commando meerdere opties:
 * :latest : pulled de laatste versie van de gevraagde image(default tag)
 * :1.2 : pulled de image met gegeven versie 
 
-1.3.8 docker push : Dit commando push een gegeven dokcer image naar een dokcer register bv. dock push test
+3.8 docker push : Dit commando push een gegeven dokcer image naar een dokcer register bv. dock push test
 
-1.3.9 docker exec : Dit commando opent eem command prompt om de gegeven container bv. 
+3.9 docker exec : Dit commando opent eem command prompt om de gegeven container bv. 
 ![image](https://github.com/user-attachments/assets/08b7fa14-2d86-4058-8d3b-08ca0b8555f1)
 
-1.3.10 docker-compose : Dit commando is een tool voor het definiëren en het runnen van meerdere containers gebruikt makende van een YAML file
+3.10 docker-compose : Dit commando is een tool voor het definiëren en het runnen van meerdere containers gebruikt makende van een YAML file
 ![image](https://github.com/user-attachments/assets/f31d0659-80f1-48fb-9664-33d380986dcc)
 
-### 1.4 DockerFile
+### 4 DockerFile
 
 
 Een Dockerfile is een blauwdruk van een Docker container. Hierin word stap voor stap beschreven hoe u docker container moet opgemaakt worden.
@@ -89,7 +89,7 @@ USER app //zet gebruiker naar app zodat je in cmd niet de root bent(dit is veili
 
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8080"] //de instructie om de container te starten
 
-### 1.5 Docker Compose
+### 5 Docker Compose
 
 Docker Compose is een tool waarmee je meerdere containers kunt runnen en beheren met één configuratiebestand (docker-compose.yml). Compose maakt het makkelijk om je services, volumes en netwerken te beheren in één YAML-bestand. Deze tool is ideaal voor developers die meerdere dingen tegelijk willen draaien, zoals een backend, database en frontend. Je werkt zo volledig in isolatie, waardoor je geen compatibiliteitsproblemen hebt met verschillende versies. Hiermee kun je ook makkelijk productiesystemen simuleren. Je gebruikt deze tool met het commando:
 docker compose up, en sluit het af met:
