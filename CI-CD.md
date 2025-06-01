@@ -30,6 +30,9 @@ Nu druk je op configure krijg je deze template te zien.
 Druk op save en dan loopt deze action.
 ![image](https://github.com/user-attachments/assets/eb51da6f-5915-4092-9b54-093ef5b8c7fd)
 
-En nu dat je pushed word loopt deze test ook automatisch.
+En nu dat je pushed of gepulled wordt loopt deze test automatisch.
 ![image](https://github.com/user-attachments/assets/1238febf-6adb-4500-b03e-201ab9b5a7bf)
+
+
+
 
