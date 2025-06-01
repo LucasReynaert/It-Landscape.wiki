@@ -109,6 +109,8 @@ FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interact
 * Waarin database de naam is van de container
 * /data/backup is de map waar de backup komt te staan
 ![image](https://github.com/user-attachments/assets/c9b21ec2-c458-4e70-a168-9a4a1e087c8b)
+**2. Back-up terugzetten: om deze backup dan te gebruiken gebruik je: <code>docker exec -i database mongorestore /data/backup</code>**
+![image](https://github.com/user-attachments/assets/36c7dc0f-6152-403d-b816-3baeb2cd2848)
 
 
 
