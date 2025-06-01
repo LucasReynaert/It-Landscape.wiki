@@ -9,3 +9,10 @@ De voordelen van deze methode zijn:
 * Minder manueel werk
 * Hogere kwaliteit
 * Makkelijker samenwerken
+
+### 2. Het opzetten van de pipeline
+**Basis image opzetten : <code>docker run -d -p 127.0.0.1:3000:3000 getting-started</code>**
+https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images#publishing-images-to-github-packages
+
+Nu dat gebeurd is kunnen we beginnen met deze image in de repository te zetten die gebruik maakt van de CI/CD pipeline van github.
+
