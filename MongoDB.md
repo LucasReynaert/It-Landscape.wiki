@@ -17,3 +17,5 @@ Snelheid: MongoDB is veel sneller dan een relationele database
 Product data management: MongoDB is perfect voor product data management. Het maakt het mogelijk om alle data te beheren in één groot centraal systeem.
 
 FACEIT: Grote gamebedrijven zoals FACEIT gebruiken MongoDB om een goede interactieve service te bieden aan gebruikers.
+
+### 2. Installatie
